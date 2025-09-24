@@ -1,0 +1,184 @@
+
+  <!DOCTYPE html>
+  <html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dfgdfg - Powered by CSB Landing Page Generator</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+      body {
+        background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+        margin: 0;
+        padding: 0;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      }
+      #container {
+        background: #ffffff;
+        color: #1f2937;
+        width: 100%;
+        max-width: 400px;
+        min-height: 80vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 2rem;
+        border-radius: 16px;
+        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        position: relative;
+        animation: fadeInUp 0.8s ease-out;
+      }
+      #link {
+        background: #6366f1;
+        color: #ffffff;
+        width: 100%;
+        transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        padding: 0.875rem 1.25rem;
+        border-radius: 12px;
+        margin-bottom: 1rem;
+        display: block;
+        text-align: center;
+        text-decoration: none;
+        box-shadow: 0 8px 25px rgba(0,0,0,0.15), 
+                    0 4px 10px rgba(0,0,0,0.1);
+        transform: translateY(0);
+        font-weight: 600;
+        font-size: 1rem;
+        position: relative;
+        overflow: hidden;
+        border: 1px solid rgba(255,255,255,0.2);
+      }
+      #link:before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+        transition: left 0.6s;
+      }
+      #link:hover:before {
+        left: 100%;
+      }
+      #link:hover {
+        transform: translateY(-3px) scale(1.02);
+        box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+        filter: brightness(1.1);
+      }
+      #link:active {
+        transform: translateY(-1px) scale(0.98);
+      }
+      .logo-container {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        overflow: hidden;
+        margin: 0 auto 1.5rem auto;
+        position: relative;
+        background: linear-gradient(45deg, rgba(255,255,255,0.1), rgba(255,255,255,0.3));
+        padding: 4px;
+        animation: logoFloat 3s ease-in-out infinite;
+      }
+      .logo-container img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 50%;
+      }
+      h1 {
+        font-size: 2rem;
+        font-weight: 700;
+        margin-bottom: 1rem;
+        text-align: center;
+        line-height: 1.2;
+        animation: titleGlow 2s ease-in-out infinite alternate;
+      }
+      .intro-text {
+        margin-bottom: 2rem;
+        text-align: center;
+        font-size: 1.1rem;
+        line-height: 1.6;
+        opacity: 0.9;
+        max-width: 300px;
+      }
+      .footer {
+        position: fixed;
+        bottom: 10px;
+        left: 50%;
+        transform: translateX(-50%);
+        font-size: 0.75rem;
+        opacity: 0.6;
+        text-align: center;
+        white-space: nowrap;
+        z-index: 1000;
+      }
+      .footer a {
+        color: inherit;
+        text-decoration: none;
+        opacity: 0.8;
+        transition: opacity 0.3s ease;
+      }
+      .footer a:hover {
+        opacity: 1;
+      }
+      @keyframes fadeInUp {
+        from { opacity: 0; transform: translateY(30px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes logoFloat {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-5px); }
+      }
+      @keyframes titleGlow {
+        0% { text-shadow: 0 0 5px rgba(0,0,0,0.1); }
+        100% { text-shadow: 0 0 20px rgba(0,0,0,0.2); }
+      }
+      @media (max-width: 480px) {
+        #container {
+          max-width: 350px;
+          padding: 1.5rem;
+        }
+        h1 { font-size: 1.75rem; }
+        #link { padding: 0.75rem 1rem; font-size: 0.9rem; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="text-center p-6 bg-white rounded-lg shadow-lg" id="container">
+      <div style="width: 100%;">
+        
+          <div class="logo-container">
+            <img src="/logoImage/1758521894889.png" alt="dfgdfg Logo">
+          </div>
+        
+        <h1>dfgdfg</h1>
+        <p class="intro-text">sa afesd fsd sd fs</p>
+        <div style="width: 100%;">
+          <a href="https://www.youtube.com/" target="_blank" id="link" rel="noopener noreferrer">
+            <i class="fas fa-external-link-alt" style="margin-right: 8px; opacity: 0.8;"></i>
+            npm audit fi
+          </a>
+        </div>
+      </div>
+    </div>
+    
+    <div class="footer">
+      <div>© 2024 All Rights Reserved - CSB Developments</div>
+      <div style="margin-top: 2px;">
+        <a href="https://www.csbodima.lk" target="_blank" rel="noopener noreferrer">
+          www.csbodima.lk
+        </a>
+      </div>
+    </div>
+  </body>
+  </html>
+  

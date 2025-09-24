@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>nuwan - nuwan2</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #047857;
+            color: #f0fdf4;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            background-image: linear-gradient(135deg, #047857 0%, #047857dd 100%);
+        }
+        .container {
+            max-width: 400px;
+            width: 100%;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px 30px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+        .intro {
+            font-size: 1.1em;
+            margin-bottom: 30px;
+            opacity: 0.9;
+            line-height: 1.6;
+        }
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        @media (max-width: 480px) {
+            .container {
+                padding: 30px 20px;
+            }
+            h1 {
+                font-size: 2em;
+            }
+            .intro {
+                font-size: 1em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="/logoImage/logo-1758691087054-575967736.png" alt="nuwan Logo" style="width: 80px; height: 80px; object-fit: cover; border-radius: 50%; margin-bottom: 20px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);">
+        <h1>nuwan</h1>
+        <p class="intro">nuwan's landingpage hub</p>
+        <div class="links">
+            <a href="https://nuwan.csbodila.lk" target="_blank" rel="noopener noreferrer" 
+         style="display: flex; align-items: center; justify-content: center; 
+                padding: 12px 24px; margin: 8px 0; background-color: #ecfdf5; 
+                color: #047857; text-decoration: none; border-radius: 8px; 
+                transition: transform 0.2s, box-shadow 0.2s; border: 2px solid #ecfdf5; 
+                font-weight: 500;"
+         onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 4px 12px rgba(0,0,0,0.15)';"
+         onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 2px 4px rgba(0,0,0,0.1)';">
+        <i class="fas fa-external-link-alt" style="margin-right: 8px; font-size: 16px;"></i>
+        portfalio
+      </a><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" 
+         style="display: flex; align-items: center; justify-content: center; 
+                padding: 12px 24px; margin: 8px 0; background-color: #ecfdf5; 
+                color: #047857; text-decoration: none; border-radius: 8px; 
+                transition: transform 0.2s, box-shadow 0.2s; border: 2px solid #ecfdf5; 
+                font-weight: 500;"
+         onmouseover="this.style.transform='translateY(-2px)'; this.style.boxShadow='0 4px 12px rgba(0,0,0,0.15)';"
+         onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='0 2px 4px rgba(0,0,0,0.1)';">
+        <i class="fab fa-youtube" style="margin-right: 8px; font-size: 16px;"></i>
+        youtube
+      </a>
+        </div>
+    </div>
+</body>
+</html>
